@@ -15,8 +15,8 @@
     "dist"
   ],
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@eslint/js": "10.0.1",
     "@semantic-release/changelog": "7.0.0",
     "@vitest/coverage-v8": "5.1.2",
@@ -24,7 +24,7 @@
     "eslint-config-prettier": "10.1.9",
     "globals": "17.14.0",
     "husky": "9.1.7",
-    "lint-staged": "17.6.2",
+    "lint-staged": "17.6.3",
     "prettier": "3.10.1",
     "semantic-release": "25.0.9",
     "typescript": "6.0.3",
